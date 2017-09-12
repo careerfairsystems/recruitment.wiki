@@ -2,9 +2,11 @@
 
 ### Requirements:
 
-* Heroku-cli
+* heroku-cli
+* git
 
 if you are using ssh options for git, you will need to upload your public ssh key to your heroku account
+### Deployment using git:
 ```git
 git pull origin master
 // Switch to temporary live branch for upload, if no local live branch is present, the option -b is needed
@@ -30,4 +32,13 @@ git remote add heroku git@heroku.com:<projectname>.git
 ```
 
 In this case the project name is arkadrecruitment.
+
+## Troubleshooting
+
+If your build does not work, there are some areas that can display useful information:
+ * View logs
+   * Option is available in the project dashboard on heroku
+ * Heroku command line
+   * heroku run bash
+     * This command opens a bash shell in heroku project, where you are greeted with a root directory with the project
 
