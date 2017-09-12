@@ -9,7 +9,8 @@ if you are using ssh options for git, you will need to upload your public ssh ke
 ### Deployment using git:
 ```git
 git pull origin master
-// Switch to temporary live branch for upload, if no local live branch is present, the option -b is needed
+// Switch to temporary live branch for upload, if no local live branch is present, 
+the option -b is needed
 git checkout live
 // Merge the bug fix to the live branch we switched to
 git merge <branch to merge from> 
