@@ -7,14 +7,17 @@
 if you are using ssh options for git, you will need to upload your public ssh key to your heroku account
 ```git
 git pull origin master
-__Switch to temporary live branch for upload, if no local live branch is present, the option -b is needed__
+// Switch to temporary live branch for upload, if no local live branch is present, the option -b is needed
 git checkout live
-git merge <branch to merge from> // Merge the bug fix to the live branch we switched to
+// Merge the bug fix to the live branch we switched to
+git merge <branch to merge from> 
 grunt build 
 git add -A
 git commit -m 'public dist'
-git push heroku -f live:master //Push live branch to heroku master branch
-git checkout master // jump back to development branch
+//Push live branch to heroku master branch
+git push heroku -f live:master
+ // jump back to development branch 
+git checkout master
 ```
 
 If this is the first time you are pushing to heroku you may need to add heroku to as a remote location:
