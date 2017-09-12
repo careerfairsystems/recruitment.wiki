@@ -7,7 +7,8 @@
 if you are using ssh options for git, you will need to upload your public ssh key to your heroku account
 ```git
 git pull origin master
-git checkout live // Switch to temporary live branch for upload, if no local live branch is present, the option -b is needed
+__Switch to temporary live branch for upload, if no local live branch is present, the option -b is needed__
+git checkout live
 git merge <branch to merge from> // Merge the bug fix to the live branch we switched to
 grunt build 
 git add -A
