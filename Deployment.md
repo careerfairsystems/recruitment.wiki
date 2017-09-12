@@ -2,8 +2,8 @@
 
 ### Requirements:
 
-* heroku-cli
-* git
+* [heroku-cli](https://devcenter.heroku.com/articles/heroku-cli)
+* [git](https://git-scm.com/)
 
 if you are using ssh options for git, you will need to upload your public ssh key to your heroku account
 ### Deployment using git:
