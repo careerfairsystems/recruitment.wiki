@@ -43,6 +43,7 @@ If your build does not work, there are some areas that can display useful inform
    * heroku run bash
      * This command opens a bash shell in heroku project, where you are greeted with a root directory with the project
  * If deployment is not working you may need to remove a line from .gitignore:
-   *   sed -i.bak '/public\/dist\//d' ./.gitignore  # remove public/dist/ line in gitignore
-
+```bash
+sed -i.bak '/public\/dist\//d' ./.gitignore  # remove public/dist/ line in gitignore
+```
 
