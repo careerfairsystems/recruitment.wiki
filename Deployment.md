@@ -46,4 +46,4 @@ If your build does not work, there are some areas that can display useful inform
 ```bash
 sed -i.bak '/public\/dist\//d' ./.gitignore  # remove public/dist/ line in gitignore
 ```
-
+ * If you are denied access while pushing to heroku, make sure you have access rights and that the proper ssh keys are added to your heroku account
