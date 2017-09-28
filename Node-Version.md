@@ -6,9 +6,9 @@
 
 To change the node version that is used by the npm installer, these 3 steps allow to change to the wanted version
 
-´´´bash
+```bash
 sudo npm cache clean -f
 sudo npm install -g n
 sudo n <version>
-´´´
+```
 
