@@ -2,4 +2,4 @@
 ### Table of contents
 
 * [Deployment](Deployment)
-* [https://github.com/careerfairsystems/recruitment/wiki/Node-Version](Node Versions)
+* [Node Version](https://github.com/careerfairsystems/recruitment/wiki/Node-Version)
